@@ -16,6 +16,7 @@ import java.util.List;
 @Setter
 @NoArgsConstructor
 @ToString
+@Table(name = "users")
 public class User {
 
     public User(String email, String firstName, String lastName, String password) {
